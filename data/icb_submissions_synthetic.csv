@@ -1,0 +1,34 @@
+submission_id,region,fictional_icb_code,site_name,submission_date,completeness_pct,governance_score,readiness_score,total_score,status,notes
+SUB-01,Region A,ICB-01,Pilot Site 01,2025-05-21,82,69,80,76.8,Not selected,Did not meet the threshold on this occasion.
+SUB-02,Region B,ICB-02,Pilot Site 02,2025-05-04,73,64,89,75.4,Not selected,Did not meet the threshold on this occasion.
+SUB-03,Region C,ICB-03,Pilot Site 03,2025-05-17,83,97,58,79.1,Not selected,Did not meet the threshold on this occasion.
+SUB-04,Region D,ICB-04,Pilot Site 04,2025-05-14,78,62,60,66.1,Not selected,Did not meet the threshold on this occasion.
+SUB-05,Region E,ICB-05,Pilot Site 05,2025-05-03,85,64,70,72.4,Not selected,Did not meet the threshold on this occasion.
+SUB-06,Region F,ICB-06,Pilot Site 06,2025-05-27,89,87,58,77.4,Not selected,Did not meet the threshold on this occasion.
+SUB-07,Region G,ICB-07,Pilot Site 07,2025-05-21,90,67,69,74.6,Not selected,Did not meet the threshold on this occasion.
+SUB-08,Region A,ICB-08,Pilot Site 08,2025-05-19,92,97,58,81.8,Shortlisted,Strong submission; reserve list.
+SUB-09,Region B,ICB-09,Pilot Site 09,2025-05-08,90,85,58,77.0,Not selected,Did not meet the threshold on this occasion.
+SUB-10,Region C,ICB-10,Pilot Site 10,2025-05-10,73,95,63,77.2,Not selected,Did not meet the threshold on this occasion.
+SUB-11,Region D,ICB-11,Pilot Site 11,2025-05-04,85,69,89,80.8,Not selected,Did not meet the threshold on this occasion.
+SUB-12,Region E,ICB-12,Pilot Site 12,2025-05-27,90,79,90,86.1,Shortlisted,Strong submission; reserve list.
+SUB-13,Region F,ICB-13,Pilot Site 13,2025-05-19,93,71,61,74.1,Not selected,Did not meet the threshold on this occasion.
+SUB-14,Region G,ICB-14,Pilot Site 14,2025-05-12,90,100,67,85.5,Shortlisted,Strong submission; reserve list.
+SUB-15,Region A,ICB-15,Pilot Site 15,2025-05-03,75,95,100,90.8,Selected,Selected as a pilot site.
+SUB-16,Region B,ICB-16,Pilot Site 16,2025-05-07,90,63,94,81.9,Selected,Selected as a pilot site.
+SUB-17,Region C,ICB-17,Pilot Site 17,2025-05-25,87,94,82,87.7,Selected,Selected as a pilot site.
+SUB-18,Region D,ICB-18,Pilot Site 18,2025-05-15,82,89,92,87.9,Shortlisted,Strong submission; reserve list.
+SUB-19,Region E,ICB-19,Pilot Site 19,2025-05-26,83,79,70,77.0,Not selected,Did not meet the threshold on this occasion.
+SUB-20,Region F,ICB-20,Pilot Site 20,2025-05-19,77,75,60,70.3,Not selected,Did not meet the threshold on this occasion.
+SUB-21,Region G,ICB-21,Pilot Site 21,2025-05-11,81,93,86,86.9,Shortlisted,Strong submission; reserve list.
+SUB-22,Region A,ICB-22,Pilot Site 22,2025-05-20,95,88,73,84.8,Shortlisted,Strong submission; reserve list.
+SUB-23,Region B,ICB-23,Pilot Site 23,2025-05-14,74,67,87,76.1,Not selected,Did not meet the threshold on this occasion.
+SUB-24,Region C,ICB-24,Pilot Site 24,2025-05-16,77,81,64,73.8,Not selected,Did not meet the threshold on this occasion.
+SUB-25,Region D,ICB-25,Pilot Site 25,2025-05-03,85,62,97,81.2,Not selected,Did not meet the threshold on this occasion.
+SUB-26,Region E,ICB-26,Pilot Site 26,2025-05-26,96,95,91,93.9,Selected,Selected as a pilot site.
+SUB-27,Region F,ICB-27,Pilot Site 27,2025-05-23,100,80,76,84.6,Selected,Selected as a pilot site.
+SUB-28,Region G,ICB-28,Pilot Site 28,2025-05-19,83,98,86,89.3,Selected,Selected as a pilot site.
+SUB-29,Region A,ICB-29,Pilot Site 29,2025-05-27,97,89,59,80.9,Not selected,Did not meet the threshold on this occasion.
+SUB-30,Region B,ICB-30,Pilot Site 30,2025-05-23,74,77,85,78.9,Not selected,Did not meet the threshold on this occasion.
+SUB-31,Region C,ICB-31,Pilot Site 31,2025-05-24,93,64,58,70.6,Not selected,Did not meet the threshold on this occasion.
+SUB-32,Region D,ICB-32,Pilot Site 32,2025-05-19,94,79,96,89.4,Selected,Selected as a pilot site.
+SUB-33,Region E,ICB-33,Pilot Site 33,2025-05-23,93,88,73,84.2,Shortlisted,Strong submission; reserve list.
